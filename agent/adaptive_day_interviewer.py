@@ -574,7 +574,6 @@ Rules:
 
     def finish(self):
 
-        self.done = True
         self.state = "done"
 
         self.save(with_chains=True)

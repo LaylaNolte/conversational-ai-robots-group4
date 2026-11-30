@@ -78,3 +78,47 @@ https://github.com/cltl/ma-communicative-robots/tree/2026
 The original course code must be downloaded
 separately. This repository contains our own
 additions and preliminary test results.
+
+## Update – 30 November 2026
+
+### Working infrastructure
+
+Scenario B has been successfully configured and tested
+on an Apple Silicon MacBook Air with 8 GB RAM.
+
+See [SCENARIO_B_SETUP.md](SCENARIO_B_SETUP.md)
+for installation, startup and shutdown instructions.
+
+### Current agent
+
+The main adaptive_day_interviewer.py file contains
+the latest V2 prototype with a fixed termination function.
+
+V1 and the original V2 are retained for comparison.
+
+### Latest development test
+
+Model: Qwen 2.5 1.5B
+Context: 4096 tokens
+
+- 6 out of 8 expected activities extracted
+- Average processing time: 24.5 seconds
+- JSON export successful
+- Basic coreference chains generated
+- Interview termination successful
+
+### Remaining development tasks
+
+- Integrate the adaptive agent with Leolani
+- Improve event classification and role extraction
+- Reduce response latency
+- Implement photo-based dialogue and confirmation
+- Test spoken interaction
+- Retrieve remote EMISSOR recordings
+- Prepare test personas and ground truth
+- Conduct physical robot experiments
+- Perform task and conversation evaluation
+
+The infrastructure is operational, but the final
+interview system is not yet complete.
+
