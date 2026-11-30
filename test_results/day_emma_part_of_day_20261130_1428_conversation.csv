@@ -1,0 +1,14 @@
+Turn;Turn nr.;Speaker;Response
+turn1;0;AGENT;Hi! I would like to hear about your day, part by part. You can type 'stop' at any time. What is your name?
+turn2;1;Emma;Hi! My name is Emma. Let's start with the first part of my day.
+turn3;2;AGENT;Nice to meet you, Emma. Should I refer to you as he, she or they?
+turn4;3;Emma;"It sounds like you're trying to figure out how to address me. Since I'm a woman and I'm the one speaking, you can refer to me as ""she."" If you have any more questions or need further details, feel free to ask! Let's continue with my day."
+turn5;4;AGENT;Where do you live? Please give the town and the country.
+turn6;5;Emma;I live in Amsterdam, Netherlands.
+turn7;6;AGENT;What did you do in the morning?
+turn8;7;Emma;From 07:40 to 08:00, I was showering. From 08:00 to 08:20, I had breakfast with my flatmate Lotte.
+turn9;8;AGENT;What did you do in the afternoon?
+turn10;9;Emma;In the afternoon, from 08:25 to 08:45, I cycled to the university. From 09:00 to 10:45, I attended a lecture. From 10:50 to 11:05, I had a coffee break with Jonas and Mila. From 11:10 to 12:30, I had a group project meeting with Jonas, Mila, and Sven. From 12:35 to 13:00, I had lunch with Mila. From 13:05 to 13:45, I signed an internship contract with Dr. Bakker
+turn11;10;AGENT;What did you do in the evening?
+turn12;11;Emma;stop
+turn13;12;AGENT;Thank you for telling me about your day! I saved 8 events to data/simulated_days/day_emma_part_of_day_20261130_1428.json

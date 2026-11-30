@@ -1,0 +1,449 @@
+{
+  "gold": "data/example_days/day1_emma_student.json",
+  "system": "data/simulated_days/day_emma_part_of_day_20261130_1428.json",
+  "event_threshold": 0.55,
+  "max_gold_events": "collected",
+  "nr_of_gold_events": 8,
+  "modes": {
+    "exact": {
+      "events": {
+        "tp": 6.0,
+        "fp": 2.0,
+        "fn": 2.0,
+        "tn": null,
+        "precision": 0.75,
+        "recall": 0.75,
+        "f1": 0.75
+      },
+      "roles": {
+        "total": {
+          "tp": 38.0,
+          "fp": 13.0,
+          "fn": 13.0,
+          "tn": 2.0,
+          "precision": 0.745,
+          "recall": 0.745,
+          "f1": 0.745
+        },
+        "who": {
+          "tp": 6.0,
+          "fp": 2.0,
+          "fn": 2.0,
+          "tn": 0.0,
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75
+        },
+        "what": {
+          "tp": 5.0,
+          "fp": 3.0,
+          "fn": 1.0,
+          "tn": 0.0,
+          "precision": 0.625,
+          "recall": 0.833,
+          "f1": 0.714
+        },
+        "with_what": {
+          "tp": 5.0,
+          "fp": 1.0,
+          "fn": 3.0,
+          "tn": 0.0,
+          "precision": 0.833,
+          "recall": 0.625,
+          "f1": 0.714
+        },
+        "with_whom": {
+          "tp": 4.0,
+          "fp": 1.0,
+          "fn": 1.0,
+          "tn": 2.0,
+          "precision": 0.8,
+          "recall": 0.8,
+          "f1": 0.8
+        },
+        "where": {
+          "tp": 6.0,
+          "fp": 2.0,
+          "fn": 2.0,
+          "tn": 0.0,
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75
+        },
+        "when": {
+          "tp": 6.0,
+          "fp": 2.0,
+          "fn": 2.0,
+          "tn": 0.0,
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75
+        },
+        "how_long": {
+          "tp": 6.0,
+          "fp": 2.0,
+          "fn": 2.0,
+          "tn": 0.0,
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75
+        }
+      },
+      "role_fillers": {
+        "total": {
+          "tp": 28.019,
+          "fp": 28.981,
+          "fn": 37.981,
+          "tn": null,
+          "precision": 0.492,
+          "recall": 0.425,
+          "f1": 0.456
+        },
+        "who": {
+          "tp": 6.0,
+          "fp": 2.0,
+          "fn": 2.0,
+          "tn": null,
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75
+        },
+        "what": {
+          "tp": 0.0,
+          "fp": 8.0,
+          "fn": 9.0,
+          "tn": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "with_what": {
+          "tp": 2.0,
+          "fp": 7.0,
+          "fn": 14.0,
+          "tn": null,
+          "precision": 0.222,
+          "recall": 0.125,
+          "f1": 0.16
+        },
+        "with_whom": {
+          "tp": 7.0,
+          "fp": 1.0,
+          "fn": 2.0,
+          "tn": null,
+          "precision": 0.875,
+          "recall": 0.778,
+          "f1": 0.824
+        },
+        "where": {
+          "tp": 3.019,
+          "fp": 4.981,
+          "fn": 4.981,
+          "tn": null,
+          "precision": 0.377,
+          "recall": 0.377,
+          "f1": 0.377
+        },
+        "when": {
+          "tp": 6.0,
+          "fp": 2.0,
+          "fn": 2.0,
+          "tn": null,
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75
+        },
+        "how_long": {
+          "tp": 4.0,
+          "fp": 4.0,
+          "fn": 4.0,
+          "tn": null,
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5
+        }
+      },
+      "event_alignment": [
+        {
+          "gold": "event2",
+          "system": "event1",
+          "similarity": 1.0,
+          "gold_label": "showering",
+          "system_label": "showering",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 1.00 + 0.25 * label 1.00; what 0.00 of 1 GOLD values matched: collected ['shower'], GOLD ['clothes']; with_what: missing, GOLD ['shower', 'towel', 'hairdryer']; where 0.86: the best match is 'bathroom', GOLD value 2 of 7, which scores 6/7, the most specific GOLD value is 'shared bathroom in the student flat'"
+        },
+        {
+          "gold": "event3",
+          "system": "event2",
+          "similarity": 1.0,
+          "gold_label": "breakfast",
+          "system_label": "breakfast",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 1.00 + 0.25 * label 1.00; what 0.00 of 3 GOLD values matched: collected ['food'], GOLD ['yoghurt', 'granola', 'coffee']; with_what 1.00 of 3 GOLD values matched: collected ['bowl', 'fork', 'knife', 'cup'], GOLD ['bowl', 'spoon', 'mug']; where 0.86: the best match is 'kitchen', GOLD value 2 of 7, which scores 6/7, the most specific GOLD value is 'shared kitchen in the student flat'"
+        },
+        {
+          "gold": "event4",
+          "system": "event3",
+          "similarity": 0.75,
+          "gold_label": "cycling to university",
+          "system_label": "cycling to the university",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 1.00 + 0.25 * label 0.00; label: 'cycling to the university' instead of 'cycling to university'; what: ['university'] is not in the GOLD; with_what 1.00 of 2 GOLD values matched: collected ['bicycle'], GOLD ['bicycle', 'rain jacket']; where 0.40: the best match is 'Netherlands', GOLD value 4 of 5, which scores 2/5, the most specific GOLD value is 'from her flat in Oost to the university campus'"
+        },
+        {
+          "gold": "event6",
+          "system": "event5",
+          "similarity": 0.75,
+          "gold_label": "coffee break",
+          "system_label": "coffee break",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 0.00 + 0.25 * label 1.00; type: 'leisure' instead of 'social'; what 0.00 of 1 GOLD values matched: collected ['coffee'], GOLD ['cappuccino']; with_what 0.00 of 1 GOLD values matched: collected ['bicycle'], GOLD ['debit card']; where 0.33: the best match is 'Netherlands', GOLD value 5 of 6, which scores 2/6, the most specific GOLD value is 'campus café'"
+        },
+        {
+          "gold": "event7",
+          "system": "event6",
+          "similarity": 0.75,
+          "gold_label": "group project meeting",
+          "system_label": "group project meeting",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 0.00 + 0.25 * label 1.00; type: 'social' instead of 'study'; what 0.00 of 1 GOLD values matched: collected ['project'], GOLD ['presentation slides']; with_what 0.00 of 2 GOLD values matched: collected ['bicycle'], GOLD ['laptop', 'whiteboard']; where 0.29: the best match is 'Netherlands', GOLD value 6 of 7, which scores 2/7, the most specific GOLD value is 'study room in the university library'; how_long 0.00: 60 instead of 80 minutes"
+        },
+        {
+          "gold": "event8",
+          "system": "event7",
+          "similarity": 1.0,
+          "gold_label": "lunch",
+          "system_label": "lunch",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 1.00 + 0.25 * label 1.00; what 0.00 of 2 GOLD values matched: collected ['lunch'], GOLD ['cheese sandwich', 'apple']; with_what 0.00 of 2 GOLD values matched: collected ['bicycle'], GOLD ['lunch box', 'water bottle']; where 0.29: the best match is 'Netherlands', GOLD value 6 of 7, which scores 2/7, the most specific GOLD value is 'bench outside the library'; how_long 0.00: 35 instead of 25 minutes"
+        }
+      ],
+      "entity_alignment": {
+        "emma": "emma",
+        "lotte": "lotte",
+        "jonas": "jonas",
+        "mila": "mila",
+        "sven": "sven"
+      }
+    },
+    "jaccard": {
+      "events": {
+        "tp": 7.0,
+        "fp": 1.0,
+        "fn": 1.0,
+        "tn": null,
+        "precision": 0.875,
+        "recall": 0.875,
+        "f1": 0.875
+      },
+      "roles": {
+        "total": {
+          "tp": 43.0,
+          "fp": 8.0,
+          "fn": 8.0,
+          "tn": 2.0,
+          "precision": 0.843,
+          "recall": 0.843,
+          "f1": 0.843
+        },
+        "who": {
+          "tp": 7.0,
+          "fp": 1.0,
+          "fn": 1.0,
+          "tn": 0.0,
+          "precision": 0.875,
+          "recall": 0.875,
+          "f1": 0.875
+        },
+        "what": {
+          "tp": 6.0,
+          "fp": 2.0,
+          "fn": 0.0,
+          "tn": 0.0,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.857
+        },
+        "with_what": {
+          "tp": 5.0,
+          "fp": 1.0,
+          "fn": 3.0,
+          "tn": 0.0,
+          "precision": 0.833,
+          "recall": 0.625,
+          "f1": 0.714
+        },
+        "with_whom": {
+          "tp": 4.0,
+          "fp": 1.0,
+          "fn": 1.0,
+          "tn": 2.0,
+          "precision": 0.8,
+          "recall": 0.8,
+          "f1": 0.8
+        },
+        "where": {
+          "tp": 7.0,
+          "fp": 1.0,
+          "fn": 1.0,
+          "tn": 0.0,
+          "precision": 0.875,
+          "recall": 0.875,
+          "f1": 0.875
+        },
+        "when": {
+          "tp": 7.0,
+          "fp": 1.0,
+          "fn": 1.0,
+          "tn": 0.0,
+          "precision": 0.875,
+          "recall": 0.875,
+          "f1": 0.875
+        },
+        "how_long": {
+          "tp": 7.0,
+          "fp": 1.0,
+          "fn": 1.0,
+          "tn": 0.0,
+          "precision": 0.875,
+          "recall": 0.875,
+          "f1": 0.875
+        }
+      },
+      "role_fillers": {
+        "total": {
+          "tp": 32.698,
+          "fp": 24.302,
+          "fn": 33.302,
+          "tn": null,
+          "precision": 0.574,
+          "recall": 0.495,
+          "f1": 0.532
+        },
+        "who": {
+          "tp": 7.0,
+          "fp": 1.0,
+          "fn": 1.0,
+          "tn": null,
+          "precision": 0.875,
+          "recall": 0.875,
+          "f1": 0.875
+        },
+        "what": {
+          "tp": 0.5,
+          "fp": 7.5,
+          "fn": 8.5,
+          "tn": null,
+          "precision": 0.062,
+          "recall": 0.056,
+          "f1": 0.059
+        },
+        "with_what": {
+          "tp": 2.0,
+          "fp": 7.0,
+          "fn": 14.0,
+          "tn": null,
+          "precision": 0.222,
+          "recall": 0.125,
+          "f1": 0.16
+        },
+        "with_whom": {
+          "tp": 7.0,
+          "fp": 1.0,
+          "fn": 2.0,
+          "tn": null,
+          "precision": 0.875,
+          "recall": 0.778,
+          "f1": 0.824
+        },
+        "where": {
+          "tp": 3.305,
+          "fp": 4.695,
+          "fn": 4.695,
+          "tn": null,
+          "precision": 0.413,
+          "recall": 0.413,
+          "f1": 0.413
+        },
+        "when": {
+          "tp": 7.0,
+          "fp": 1.0,
+          "fn": 1.0,
+          "tn": null,
+          "precision": 0.875,
+          "recall": 0.875,
+          "f1": 0.875
+        },
+        "how_long": {
+          "tp": 5.893,
+          "fp": 2.107,
+          "fn": 2.107,
+          "tn": null,
+          "precision": 0.737,
+          "recall": 0.737,
+          "f1": 0.737
+        }
+      },
+      "event_alignment": [
+        {
+          "gold": "event2",
+          "system": "event1",
+          "similarity": 1.0,
+          "gold_label": "showering",
+          "system_label": "showering",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 1.00 + 0.25 * label 1.00; what 0.00 of 1 GOLD values matched: collected ['shower'], GOLD ['clothes']; with_what: missing, GOLD ['shower', 'towel', 'hairdryer']; where 0.86: the best match is 'bathroom', GOLD value 2 of 7, which scores 6/7, the most specific GOLD value is 'shared bathroom in the student flat'"
+        },
+        {
+          "gold": "event3",
+          "system": "event2",
+          "similarity": 1.0,
+          "gold_label": "breakfast",
+          "system_label": "breakfast",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 1.00 + 0.25 * label 1.00; what 0.00 of 3 GOLD values matched: collected ['food'], GOLD ['yoghurt', 'granola', 'coffee']; with_what 1.00 of 3 GOLD values matched: collected ['bowl', 'fork', 'knife', 'cup'], GOLD ['bowl', 'spoon', 'mug']; where 0.86: the best match is 'kitchen', GOLD value 2 of 7, which scores 6/7, the most specific GOLD value is 'shared kitchen in the student flat'"
+        },
+        {
+          "gold": "event4",
+          "system": "event3",
+          "similarity": 1.0,
+          "gold_label": "cycling to university",
+          "system_label": "cycling to the university",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 1.00 + 0.25 * label 1.00; what: ['university'] is not in the GOLD; with_what 1.00 of 2 GOLD values matched: collected ['bicycle'], GOLD ['bicycle', 'rain jacket']; where 0.40: the best match is 'Netherlands', GOLD value 4 of 5, which scores 2/5, the most specific GOLD value is 'from her flat in Oost to the university campus'"
+        },
+        {
+          "gold": "event5",
+          "system": "event4",
+          "similarity": 0.625,
+          "gold_label": "attending lecture",
+          "system_label": "lecture",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 0.00 + 0.25 * label 0.50; type: 'social' instead of 'study'; label: 'lecture' instead of 'attending lecture'; what 0.50 of 1 GOLD values matched: collected ['lecture'], GOLD ['lecture notes']; with_what: missing, GOLD ['laptop', 'notebook']; with_whom: missing, GOLD ['about 150 fellow students', 'the lecturer']; where 0.29: the best match is 'university' with 'university campus', GOLD value 4 of 7, which scores 4/7, the most specific GOLD value is 'lecture hall in the main university building'; how_long 0.43: 45 instead of 105 minutes"
+        },
+        {
+          "gold": "event6",
+          "system": "event5",
+          "similarity": 0.75,
+          "gold_label": "coffee break",
+          "system_label": "coffee break",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 0.00 + 0.25 * label 1.00; type: 'leisure' instead of 'social'; what 0.00 of 1 GOLD values matched: collected ['coffee'], GOLD ['cappuccino']; with_what 0.00 of 1 GOLD values matched: collected ['bicycle'], GOLD ['debit card']; where 0.33: the best match is 'Netherlands', GOLD value 5 of 6, which scores 2/6, the most specific GOLD value is 'campus café'"
+        },
+        {
+          "gold": "event7",
+          "system": "event6",
+          "similarity": 0.75,
+          "gold_label": "group project meeting",
+          "system_label": "group project meeting",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 0.00 + 0.25 * label 1.00; type: 'social' instead of 'study'; what 0.00 of 1 GOLD values matched: collected ['project'], GOLD ['presentation slides']; with_what 0.00 of 2 GOLD values matched: collected ['bicycle'], GOLD ['laptop', 'whiteboard']; where 0.29: the best match is 'Netherlands', GOLD value 6 of 7, which scores 2/7, the most specific GOLD value is 'study room in the university library'; how_long 0.75: 60 instead of 80 minutes"
+        },
+        {
+          "gold": "event8",
+          "system": "event7",
+          "similarity": 1.0,
+          "gold_label": "lunch",
+          "system_label": "lunch",
+          "comment": "similarity = 0.5 * time 1.00 + 0.25 * type 1.00 + 0.25 * label 1.00; what 0.00 of 2 GOLD values matched: collected ['lunch'], GOLD ['cheese sandwich', 'apple']; with_what 0.00 of 2 GOLD values matched: collected ['bicycle'], GOLD ['lunch box', 'water bottle']; where 0.29: the best match is 'Netherlands', GOLD value 6 of 7, which scores 2/7, the most specific GOLD value is 'bench outside the library'; how_long 0.71: 35 instead of 25 minutes"
+        }
+      ],
+      "entity_alignment": {
+        "emma": "emma",
+        "lotte": "lotte",
+        "jonas": "jonas",
+        "mila": "mila",
+        "sven": "sven"
+      }
+    }
+  }
+}

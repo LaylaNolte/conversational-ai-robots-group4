@@ -1,0 +1,241 @@
+{
+  "event1": {
+    "event_type": "work",
+    "event_label": "Wake up",
+    "who": [
+      "emma"
+    ],
+    "what": [],
+    "description": "Wake up",
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "Can you tell me about your day, from the moment you woke up?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "I woke up at 7 am, had breakfast at home and cycled to university. I attended a lecture with my friend Sarah and had lunch with her at the university cafeteria. In the afternoon I went to the gym."
+      }
+    ],
+    "where": [],
+    "when": [],
+    "how_long": null,
+    "with_what": [
+      "bed"
+    ],
+    "with_whom": [
+      "User"
+    ]
+  },
+  "event2": {
+    "event_type": "meal",
+    "event_label": "Breakfast",
+    "who": [
+      "emma"
+    ],
+    "what": [],
+    "description": "Breakfast",
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "Can you tell me about your day, from the moment you woke up?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "I woke up at 7 am, had breakfast at home and cycled to university. I attended a lecture with my friend Sarah and had lunch with her at the university cafeteria. In the afternoon I went to the gym."
+      }
+    ],
+    "where": [],
+    "when": [],
+    "how_long": null,
+    "with_what": [
+      "food"
+    ],
+    "with_whom": [
+      "User"
+    ]
+  },
+  "event3": {
+    "event_type": "communication",
+    "event_label": "Cycling to university",
+    "who": [
+      "emma"
+    ],
+    "what": [],
+    "description": "Cycling to university",
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "Can you tell me about your day, from the moment you woke up?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "I woke up at 7 am, had breakfast at home and cycled to university. I attended a lecture with my friend Sarah and had lunch with her at the university cafeteria. In the afternoon I went to the gym."
+      }
+    ],
+    "where": [],
+    "when": [],
+    "how_long": null,
+    "with_what": [
+      "bike"
+    ],
+    "with_whom": [
+      "User"
+    ]
+  },
+  "event4": {
+    "event_type": "work",
+    "event_label": "Attended lecture with Sarah",
+    "who": [
+      "emma"
+    ],
+    "what": [],
+    "description": "Attended lecture with Sarah",
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "Can you tell me about your day, from the moment you woke up?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "I woke up at 7 am, had breakfast at home and cycled to university. I attended a lecture with my friend Sarah and had lunch with her at the university cafeteria. In the afternoon I went to the gym."
+      }
+    ],
+    "where": [],
+    "when": [],
+    "how_long": null,
+    "with_what": [
+      "lecture"
+    ],
+    "with_whom": [
+      "User",
+      "Sarah"
+    ]
+  },
+  "event5": {
+    "event_type": "meal",
+    "event_label": "Lunch with Sarah",
+    "who": [
+      "emma"
+    ],
+    "what": [],
+    "description": "Lunch with Sarah",
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "Can you tell me about your day, from the moment you woke up?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "I woke up at 7 am, had breakfast at home and cycled to university. I attended a lecture with my friend Sarah and had lunch with her at the university cafeteria. In the afternoon I went to the gym."
+      }
+    ],
+    "where": [],
+    "when": [],
+    "how_long": null,
+    "with_what": [
+      "food"
+    ],
+    "with_whom": [
+      "User",
+      "Sarah"
+    ]
+  },
+  "event6": {
+    "event_type": "work",
+    "event_label": "Gym visit",
+    "who": [
+      "emma"
+    ],
+    "what": [],
+    "description": "Gym visit",
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "Can you tell me about your day, from the moment you woke up?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "I woke up at 7 am, had breakfast at home and cycled to university. I attended a lecture with my friend Sarah and had lunch with her at the university cafeteria. In the afternoon I went to the gym."
+      }
+    ],
+    "where": [],
+    "when": [],
+    "how_long": null,
+    "with_what": [
+      "gym equipment"
+    ],
+    "with_whom": [
+      "User"
+    ]
+  },
+  "event7": {
+    "event_type": "other",
+    "event_label": "Cooked pasta",
+    "who": [
+      "emma"
+    ],
+    "what": [],
+    "description": "Cooked pasta",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "So far, I noted: Attended lecture with Sarah, Lunch with Sarah, Gym visit. What else did you do in the morning?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "In the evening I cooked pasta at home with my roommate Julia. Afterwards we watched a movie together until 10 pm."
+      }
+    ],
+    "where": [],
+    "when": [],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": [
+      "User",
+      "Julia"
+    ]
+  },
+  "event8": {
+    "event_type": "other",
+    "event_label": "Watched movie",
+    "who": [
+      "emma"
+    ],
+    "what": [],
+    "description": "Watched movie",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "So far, I noted: Attended lecture with Sarah, Lunch with Sarah, Gym visit. What else did you do in the morning?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "In the evening I cooked pasta at home with my roommate Julia. Afterwards we watched a movie together until 10 pm."
+      }
+    ],
+    "where": [],
+    "when": [],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": [
+      "User"
+    ]
+  }
+}

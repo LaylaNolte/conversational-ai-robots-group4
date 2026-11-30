@@ -1,0 +1,12 @@
+.venv/
+.venv311/
+__pycache__/
+*.pyc
+.env
+.env.*
+custom.config
+custom_server.config*
+.DS_Store
+.ipynb_checkpoints/
+*.gguf
+*.log

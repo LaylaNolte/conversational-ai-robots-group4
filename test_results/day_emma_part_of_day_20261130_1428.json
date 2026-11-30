@@ -1,0 +1,482 @@
+{
+  "event1": {
+    "event_type": "personal_care",
+    "event_label": "showering",
+    "who": [
+      "Emma"
+    ],
+    "what": [
+      "shower"
+    ],
+    "description": "took a shower",
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "What did you do in the morning?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "From 07:40 to 08:00, I was showering. From 08:00 to 08:20, I had breakfast with my flatmate Lotte."
+      }
+    ],
+    "where": [
+      "bathroom of her apartment",
+      "bathroom",
+      "her apartment",
+      "I live in Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:40",
+      "twenty to eight",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 20,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event2": {
+    "event_type": "meal",
+    "event_label": "breakfast",
+    "who": [
+      "Emma"
+    ],
+    "what": [
+      "food"
+    ],
+    "description": "had breakfast",
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "What did you do in the morning?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "From 07:40 to 08:00, I was showering. From 08:00 to 08:20, I had breakfast with my flatmate Lotte."
+      }
+    ],
+    "where": [
+      "kitchen of her apartment",
+      "kitchen",
+      "her apartment",
+      "I live in Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "08:00",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 20,
+    "with_what": [
+      "bowl",
+      "fork",
+      "knife",
+      "cup"
+    ],
+    "with_whom": [
+      "Lotte"
+    ]
+  },
+  "event3": {
+    "event_type": "travel",
+    "event_label": "cycling to the university",
+    "who": [
+      "Emma"
+    ],
+    "what": [
+      "university"
+    ],
+    "description": "cycled to the university",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "What did you do in the afternoon?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "In the afternoon, from 08:25 to 08:45, I cycled to the university. From 09:00 to 10:45, I attended a lecture. From 10:50 to 11:05, I had a coffee break with Jonas and Mila. From 11:10 to 12:30, I had a group project meeting with Jonas, Mila, and Sven. From 12:35 to 13:00, I had lunch with Mila. From 13:05 to 13:45, I signed an internship contract with Dr. Bakker"
+      }
+    ],
+    "where": [
+      "university",
+      "I live in Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "08:25",
+      "twenty-five past eight",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 20,
+    "with_what": [
+      "bicycle"
+    ],
+    "with_whom": []
+  },
+  "event4": {
+    "event_type": "social",
+    "event_label": "lecture",
+    "who": [
+      "Emma"
+    ],
+    "what": [
+      "lecture"
+    ],
+    "description": "attended a lecture",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "What did you do in the afternoon?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "In the afternoon, from 08:25 to 08:45, I cycled to the university. From 09:00 to 10:45, I attended a lecture. From 10:50 to 11:05, I had a coffee break with Jonas and Mila. From 11:10 to 12:30, I had a group project meeting with Jonas, Mila, and Sven. From 12:35 to 13:00, I had lunch with Mila. From 13:05 to 13:45, I signed an internship contract with Dr. Bakker"
+      }
+    ],
+    "where": [
+      "university",
+      "I live in Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "09:00",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 45,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event5": {
+    "event_type": "leisure",
+    "event_label": "coffee break",
+    "who": [
+      "Emma"
+    ],
+    "what": [
+      "coffee"
+    ],
+    "description": "had a coffee break",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "What did you do in the afternoon?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "In the afternoon, from 08:25 to 08:45, I cycled to the university. From 09:00 to 10:45, I attended a lecture. From 10:50 to 11:05, I had a coffee break with Jonas and Mila. From 11:10 to 12:30, I had a group project meeting with Jonas, Mila, and Sven. From 12:35 to 13:00, I had lunch with Mila. From 13:05 to 13:45, I signed an internship contract with Dr. Bakker"
+      }
+    ],
+    "where": [
+      "kitchen of her house",
+      "kitchen",
+      "her house",
+      "I live in Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "10:50",
+      "ten to eleven",
+      "11 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 15,
+    "with_what": [
+      "bicycle"
+    ],
+    "with_whom": [
+      "Jonas",
+      "Mila"
+    ]
+  },
+  "event6": {
+    "event_type": "social",
+    "event_label": "group project meeting",
+    "who": [
+      "Emma"
+    ],
+    "what": [
+      "project"
+    ],
+    "description": "had a group project meeting",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "What did you do in the afternoon?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "In the afternoon, from 08:25 to 08:45, I cycled to the university. From 09:00 to 10:45, I attended a lecture. From 10:50 to 11:05, I had a coffee break with Jonas and Mila. From 11:10 to 12:30, I had a group project meeting with Jonas, Mila, and Sven. From 12:35 to 13:00, I had lunch with Mila. From 13:05 to 13:45, I signed an internship contract with Dr. Bakker"
+      }
+    ],
+    "where": [
+      "kitchen of her house",
+      "kitchen",
+      "her house",
+      "I live in Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "11:10",
+      "ten past eleven",
+      "11 o'clock",
+      "late in the morning",
+      "morning"
+    ],
+    "how_long": 60,
+    "with_what": [
+      "bicycle"
+    ],
+    "with_whom": [
+      "Jonas",
+      "Mila",
+      "Sven"
+    ]
+  },
+  "event7": {
+    "event_type": "meal",
+    "event_label": "lunch",
+    "who": [
+      "Emma"
+    ],
+    "what": [
+      "lunch"
+    ],
+    "description": "had lunch",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "What did you do in the afternoon?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "In the afternoon, from 08:25 to 08:45, I cycled to the university. From 09:00 to 10:45, I attended a lecture. From 10:50 to 11:05, I had a coffee break with Jonas and Mila. From 11:10 to 12:30, I had a group project meeting with Jonas, Mila, and Sven. From 12:35 to 13:00, I had lunch with Mila. From 13:05 to 13:45, I signed an internship contract with Dr. Bakker"
+      }
+    ],
+    "where": [
+      "kitchen of her house",
+      "kitchen",
+      "her house",
+      "I live in Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "12:35",
+      "twenty-five to one",
+      "1 o'clock",
+      "around noon",
+      "midday"
+    ],
+    "how_long": 35,
+    "with_what": [
+      "bicycle"
+    ],
+    "with_whom": [
+      "Mila"
+    ]
+  },
+  "event8": {
+    "event_type": "social",
+    "event_label": "signing an internship contract",
+    "who": [
+      "Emma"
+    ],
+    "what": [
+      "contract"
+    ],
+    "description": "signed an internship contract",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "What did you do in the afternoon?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "In the afternoon, from 08:25 to 08:45, I cycled to the university. From 09:00 to 10:45, I attended a lecture. From 10:50 to 11:05, I had a coffee break with Jonas and Mila. From 11:10 to 12:30, I had a group project meeting with Jonas, Mila, and Sven. From 12:35 to 13:00, I had lunch with Mila. From 13:05 to 13:45, I signed an internship contract with Dr. Bakker"
+      }
+    ],
+    "where": [
+      "kitchen of her house",
+      "kitchen",
+      "her house",
+      "I live in Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "13:05",
+      "five past one",
+      "1 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 35,
+    "with_what": [
+      "bicycle"
+    ],
+    "with_whom": [
+      "Dr. Bakker"
+    ]
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "emma",
+      "name": "Emma",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Emma"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Emma"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Emma"
+        },
+        {
+          "event": "event4",
+          "field": "who",
+          "mention": "Emma"
+        },
+        {
+          "event": "event5",
+          "field": "who",
+          "mention": "Emma"
+        },
+        {
+          "event": "event6",
+          "field": "who",
+          "mention": "Emma"
+        },
+        {
+          "event": "event7",
+          "field": "who",
+          "mention": "Emma"
+        },
+        {
+          "event": "event8",
+          "field": "who",
+          "mention": "Emma"
+        }
+      ]
+    },
+    {
+      "entity_id": "jonas",
+      "name": "Jonas",
+      "type": "person",
+      "description": "Emma's colleague",
+      "mentions": [
+        {
+          "event": "event5",
+          "field": "with_whom",
+          "mention": "Jonas"
+        },
+        {
+          "event": "event6",
+          "field": "with_whom",
+          "mention": "Jonas"
+        }
+      ]
+    },
+    {
+      "entity_id": "mila",
+      "name": "Mila",
+      "type": "person",
+      "description": "Emma's colleague",
+      "mentions": [
+        {
+          "event": "event5",
+          "field": "with_whom",
+          "mention": "Mila"
+        },
+        {
+          "event": "event6",
+          "field": "with_whom",
+          "mention": "Mila"
+        },
+        {
+          "event": "event7",
+          "field": "with_whom",
+          "mention": "Mila"
+        }
+      ]
+    },
+    {
+      "entity_id": "sven",
+      "name": "Sven",
+      "type": "person",
+      "description": "Emma's colleague",
+      "mentions": [
+        {
+          "event": "event6",
+          "field": "with_whom",
+          "mention": "Sven"
+        }
+      ]
+    },
+    {
+      "entity_id": "dr_bakker",
+      "name": "Dr. Bakker",
+      "type": "person",
+      "description": "Emma's boss",
+      "mentions": [
+        {
+          "event": "event8",
+          "field": "with_whom",
+          "mention": "Dr. Bakker"
+        }
+      ]
+    },
+    {
+      "entity_id": "lotte",
+      "name": "Lotte",
+      "type": "person",
+      "description": "Emma's friend",
+      "mentions": [
+        {
+          "event": "event2",
+          "field": "with_whom",
+          "mention": "Lotte"
+        }
+      ]
+    }
+  ]
+}

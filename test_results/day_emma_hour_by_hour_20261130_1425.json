@@ -1,0 +1,84 @@
+{
+  "event1": {
+    "event_type": "meal",
+    "event_label": "breakfast",
+    "who": [
+      "emma"
+    ],
+    "what": [
+      "food"
+    ],
+    "description": "ate breakfast at home alone",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "What did you do at 7 o'clock?"
+      },
+      {
+        "turn_id": 11,
+        "utterance": "Who were you with?"
+      },
+      {
+        "turn_id": 13,
+        "utterance": "What did you use for it, such as tools, devices or a vehicle?"
+      },
+      {
+        "turn_id": 15,
+        "utterance": "How long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "I had breakfast at home at 7 am."
+      },
+      {
+        "turn_id": 12,
+        "utterance": "i was alone"
+      },
+      {
+        "turn_id": 14,
+        "utterance": "A toaster and a coffee machine."
+      },
+      {
+        "turn_id": 16,
+        "utterance": "30 minutes"
+      }
+    ],
+    "where": [
+      "kitchen of her house",
+      "kitchen",
+      "her house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:00",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "toaster",
+      "coffee machine"
+    ],
+    "with_whom": []
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "emma",
+      "name": "emma",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "emma"
+        }
+      ]
+    }
+  ]
+}

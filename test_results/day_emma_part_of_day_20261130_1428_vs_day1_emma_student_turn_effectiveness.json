@@ -1,0 +1,41 @@
+{
+  "gold": "data/example_days/day1_emma_student.json",
+  "system": "data/simulated_days/day_emma_part_of_day_20261130_1428.json",
+  "max_gold_events": "collected",
+  "nr_of_gold_events": 8,
+  "nr_of_turns": 4,
+  "nr_of_agent_turns": 2,
+  "nr_of_user_turns": 2,
+  "counts": {
+    "nr_of_events": {
+      "total": 8.0,
+      "average_per_user_turn": 4.0,
+      "ratio_per_turn": 2.0
+    },
+    "nr_of_roles": {
+      "total": 51.0,
+      "average_per_user_turn": 25.5,
+      "ratio_per_turn": 12.75
+    },
+    "nr_of_correct_events_exact": {
+      "total": 6.0,
+      "average_per_user_turn": 3.0,
+      "ratio_per_turn": 1.5
+    },
+    "nr_of_correct_events_jaccard": {
+      "total": 7.0,
+      "average_per_user_turn": 3.5,
+      "ratio_per_turn": 1.75
+    },
+    "nr_of_correct_roles_exact": {
+      "total": 24.269,
+      "average_per_user_turn": 12.134,
+      "ratio_per_turn": 6.067
+    },
+    "nr_of_correct_roles_jaccard": {
+      "total": 28.947,
+      "average_per_user_turn": 14.474,
+      "ratio_per_turn": 7.237
+    }
+  }
+}
