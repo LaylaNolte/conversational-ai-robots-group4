@@ -1,0 +1,40 @@
+{
+  "events": [
+    {
+      "what": "woke up",
+      "when": "07:00",
+      "how_long": null
+    },
+    {
+      "what": "had breakfast",
+      "where": "home",
+      "when": "07:00",
+      "how_long": null
+    },
+    {
+      "what": "cycled to university",
+      "when": "07:00",
+      "how_long": null
+    },
+    {
+      "what": "attended a lecture",
+      "where": "university",
+      "when": "08:00",
+      "with_whom": "Sarah"
+    },
+    {
+      "what": "had lunch",
+      "where": "university cafeteria",
+      "when": "12:00",
+      "with_whom": "Sarah",
+      "how_long": null
+    },
+    {
+      "what": "went to the gym",
+      "where": "gym",
+      "when": "15:00",
+      "with_whom": null,
+      "how_long": 60
+    }
+  ]
+}
