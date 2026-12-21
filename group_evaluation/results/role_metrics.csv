@@ -1,0 +1,13 @@
+persona,role,status,applicable,exact,partial,missing,false_positive,correct_absence,precision_exact,recall_exact,f1_exact
+jan,who,unsupported,0,0,0,0,0,0,0,0,0
+jan,with_whom,evaluated,18,3,1,14,0,0,1.0,0.1765,0.3
+jan,what,unsupported,0,0,0,0,0,0,0,0,0
+jan,with_what,unsupported,0,0,0,0,0,0,0,0,0
+marieke,who,unsupported,0,0,0,0,0,0,0,0,0
+marieke,with_whom,evaluated,7,0,0,7,1,4,0.0,0.0,0
+marieke,what,unsupported,0,0,0,0,0,0,0,0,0
+marieke,with_what,unsupported,0,0,0,0,0,0,0,0,0
+kofi,who,unsupported,0,0,0,0,0,0,0,0,0
+kofi,with_whom,evaluated,10,0,1,9,2,4,0.0,0.0,0
+kofi,what,unsupported,0,0,0,0,0,0,0,0,0
+kofi,with_what,unsupported,0,0,0,0,0,0,0,0,0

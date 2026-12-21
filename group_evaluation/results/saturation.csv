@@ -1,0 +1,9 @@
+persona,method,strict_matches,correct_slots,conditional_total,conditional_correctness,all_gold_slots,conservative_four_slot_saturation
+jan,exact,12,11,48,0.2292,80,0.1375
+jan,approximate,12,13,48,0.2708,80,0.1625
+marieke,exact,9,7,34,0.2059,80,0.0875
+marieke,approximate,9,10,34,0.2941,80,0.125
+kofi,exact,10,8,38,0.2105,80,0.1
+kofi,approximate,10,12,38,0.3158,80,0.15
+overall,exact,31,26,120,0.2167,240,0.1083
+overall,approximate,31,35,120,0.2917,240,0.1458

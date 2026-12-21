@@ -1,0 +1,24 @@
+# Private evaluation data
+ground_truth/
+extracted/
+raw_data/
+transcripts/
+
+# Exclude detailed results by default
+results/*
+!results/conversation_summary.csv
+!results/event_category_metrics.csv
+!results/event_metrics.csv
+!results/role_metrics.csv
+!results/saturation.csv
+!results/slot_completeness.csv
+!results/slot_correctness_summary.csv
+
+# Local files
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+*.wav
+*.zip

@@ -1,0 +1,4 @@
+persona,duration_minutes,total_records,robot_utterances,audio_fragments,nonempty_transcripts,empty_transcripts,breakfast_repetitions,breakfast_percentage
+jan,7.71,127,64,62,48,14,25,39.06
+marieke,8.19,137,70,66,46,20,29,41.43
+kofi,6.5,133,69,62,47,15,39,56.52

@@ -1,0 +1,9 @@
+persona,method,ground_truth,extracted,true_positives,false_positives,false_negatives,precision,recall,f1
+jan,strict,20,29,12,17,8,0.4138,0.6,0.4898
+jan,relaxed,20,29,14,15,6,0.4828,0.7,0.5714
+marieke,strict,20,30,9,21,11,0.3,0.45,0.36
+marieke,relaxed,20,30,11,19,9,0.3667,0.55,0.44
+kofi,strict,20,23,10,13,10,0.4348,0.5,0.4651
+kofi,relaxed,20,23,13,10,7,0.5652,0.65,0.6047
+overall,strict,60,82,31,51,29,0.378,0.5167,0.4366
+overall,relaxed,60,82,38,44,22,0.4634,0.6333,0.5352

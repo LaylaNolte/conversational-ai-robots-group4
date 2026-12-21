@@ -1,0 +1,17 @@
+persona,slot,filled,total,completeness
+jan,where,27,29,0.931
+jan,when,29,29,1.0
+jan,with_whom,9,29,0.3103
+jan,how_long,4,29,0.1379
+marieke,where,26,30,0.8667
+marieke,when,30,30,1.0
+marieke,with_whom,3,30,0.1
+marieke,how_long,2,30,0.0667
+kofi,where,18,23,0.7826
+kofi,when,23,23,1.0
+kofi,with_whom,3,23,0.1304
+kofi,how_long,1,23,0.0435
+overall,where,71,82,0.8659
+overall,when,82,82,1.0
+overall,with_whom,15,82,0.1829
+overall,how_long,7,82,0.0854
